@@ -1,0 +1,16 @@
+[theme]
+# Dark theme built from the NeuroECHO logo.
+base = "dark"
+primaryColor = "#7B6FF0"              # violet from the middle of the brain gradient
+backgroundColor = "#000000"           # same black as the logo background
+secondaryBackgroundColor = "#12121A"  # near-black for inputs, expanders, tables
+textColor = "#E6E9F2"                 # soft white text
+font = "'Helvetica Neue', Helvetica, Arial, sans-serif"   # body text
+headingFont = "sans serif"            # titles and subtitles keep the original font
+
+[theme.sidebar]
+backgroundColor = "#000000"           # matches the logo so it looks transparent
+secondaryBackgroundColor = "#12121A"
+
+[server]
+enableStaticServing = true            # serves ./static (brand font) at /app/static/
