@@ -126,7 +126,7 @@ st.markdown(
     /* Brand font (Exo 2, SIL Open Font License, see static/fonts/OFL.txt) */
     @font-face {{
       font-family: 'Exo 2 NE';
-      src: url('/app/static/fonts/Exo2-Variable.ttf') format('truetype');
+      src: url('app/static/fonts/Exo2-Variable.ttf') format('truetype');
       font-weight: 100 900;
       font-display: swap;
     }}
@@ -518,7 +518,7 @@ def render_task(task_key):
         <div class="ne-picture-wrap">
           <div style="width:min(760px, 100%);">
             <div class="ne-picture">
-              <img src="/app/static/ctd_picture.jpg"
+              <img src="app/static/ctd_picture.jpg"
                    alt="Picture to describe: a kitchen scene">
             </div>
             <div class="ne-picture-caption">
