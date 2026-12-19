@@ -472,7 +472,7 @@ def render_home():
           "NeuroECHO listens to **how** you speak rather than **what** you"
           " say. It measures subtle acoustic biomarkers (eGeMAPSv02) across"
           " three short speech tasks to screen for **HC**, **MCI+**, and"
-          " **MCI-**, targeting early-stage cases (`MCI+`) that often pass"
+          " **MCI-**, targeting early-stage cases (MCI+) that often pass"
           " linguistic assessments."
       )
   with steps_col:
